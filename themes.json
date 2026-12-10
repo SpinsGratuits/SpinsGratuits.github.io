@@ -1,0 +1,92 @@
+[
+  {
+    "id": "clair",
+    "nom": {
+      "en": "Clean Light",
+      "fr": "Clair Épuré",
+      "it": "Chiaro Pulito",
+      "de": "Helles Design",
+      "es": "Claro Limpio",
+      "pt": "Claro Limpo"
+    },
+    "gratuit": true,
+    "fond": "#F4F6F9",
+    "touche": "#FFFFFF",
+    "touche_sec": "#E8F0FE",
+    "texte": "#14181B",
+    "texte_sec": "#57636C",
+    "accent": "#3B82F6"
+  },
+  {
+    "id": "sombre",
+    "nom": {
+      "en": "Carbon Dark",
+      "fr": "Sombre Carbone",
+      "it": "Scuro Carbonio",
+      "de": "Karbon Dunkel",
+      "es": "Oscuro Carbón",
+      "pt": "Escuro Carbono"
+    },
+    "gratuit": true,
+    "fond": "#121417",
+    "touche": "#1E2228",
+    "touche_sec": "#2A303C",
+    "texte": "#F1F5F9",
+    "texte_sec": "#94A3B8",
+    "accent": "#60A5FA"
+  },
+  {
+    "id": "ocean",
+    "nom": {
+      "en": "Deep Ocean",
+      "fr": "Bleu Océan",
+      "it": "Blu Oceano",
+      "de": "Tiefsee Blau",
+      "es": "Azul Océano",
+      "pt": "Azul Oceano"
+    },
+    "gratuit": false,
+    "fond": "#0F172A",
+    "touche": "#1E293B",
+    "touche_sec": "#172554",
+    "texte": "#F8FAFC",
+    "texte_sec": "#94A3B8",
+    "accent": "#38BDF8"
+  },
+  {
+    "id": "foret",
+    "nom": {
+      "en": "Emerald Forest",
+      "fr": "Vert Émeraude",
+      "it": "Verde Smeraldo",
+      "de": "Smaragdgrün",
+      "es": "Verde Esmeralda",
+      "pt": "Verde Esmeralda"
+    },
+    "gratuit": false,
+    "fond": "#ECFDF5",
+    "touche": "#FFFFFF",
+    "touche_sec": "#D1FAE5",
+    "texte": "#064E3B",
+    "texte_sec": "#047857",
+    "accent": "#10B981"
+  },
+  {
+    "id": "sunset",
+    "nom": {
+      "en": "Warm Sunset",
+      "fr": "Terracotta Chaleureux",
+      "it": "Tramonto Caldo",
+      "de": "Warmer Sonnenuntergang",
+      "es": "Atardecer Cálido",
+      "pt": "Pôr do Sol Quente"
+    },
+    "gratuit": false,
+    "fond": "#FFF7ED",
+    "touche": "#FFFFFF",
+    "touche_sec": "#FFEDD5",
+    "texte": "#431407",
+    "texte_sec": "#9A3412",
+    "accent": "#F97316"
+  }
+]
