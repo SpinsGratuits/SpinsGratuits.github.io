@@ -72,6 +72,24 @@
     "accent": "#10B981"
   },
   {
+    "id": "cyberpunk",
+    "nom": {
+      "en": "Cyberpunk Neon",
+      "fr": "Cyberpunk Néon",
+      "it": "Cyberpunk Neon",
+      "de": "Cyberpunk Neon",
+      "es": "Cyberpunk Neón",
+      "pt": "Cyberpunk Néon"
+    },
+    "gratuit": false,
+    "fond": "#090414",
+    "touche": "#150A2B",
+    "touche_sec": "#261147",
+    "texte": "#00F5D4",
+    "texte_sec": "#B5179E",
+    "accent": "#FF007F"
+  }
+  {
     "id": "sunset",
     "nom": {
       "en": "Warm Sunset",
